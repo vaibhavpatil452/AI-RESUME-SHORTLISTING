@@ -177,8 +177,8 @@ This project demonstrates:
 ---
 
 ## 👨‍💻 Author
+vaibhav patil
 
-**Your Name**
 
 AI & Machine Learning Enthusiast
 
